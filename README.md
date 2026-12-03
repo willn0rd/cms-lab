@@ -118,3 +118,10 @@ Strona główna → „Zobacz ofertę” → Sklep / Akcesoria → filtr „ośw
 - **Technologiczne** - Poprawa pliku .yml, rozwiązanie problemu z bazą danych - każda strona oprócz głównej była przekierowana na localhost (zakładanie nowego codespace nie pomagało) 
 - **Planowanie** - Używane do odbijania pomysłów
 - **Szablon** - szablon do stron sprzedażowych, wymagał edycji, ale generalna struktura została wykonana przez AI
+
+## 7. Hierarcha szablonów
+- **Wpis blogowy** -> single.html
+- **Strona** (Kontakt, O nas) -> page.html
+- **Archiwum wpisów** -> archive.html
+- **Error 404** -> 404.html
+- **Szablon awaryjny** -> index.html
