@@ -117,3 +117,4 @@ Strona główna → „Zobacz ofertę” → Sklep / Akcesoria → filtr „ośw
 - **Tekst** - Persony, Mapa strony, część tekstu wstawionego w stronach, generalne redagowanie tekstu
 - **Technologiczne** - Poprawa pliku .yml, rozwiązanie problemu z bazą danych - każda strona oprócz głównej była przekierowana na localhost (zakładanie nowego codespace nie pomagało) 
 - **Planowanie** - Używane do odbijania pomysłów
+- **Szablon** - szablon do stron sprzedażowych, wymagał edycji, ale generalna struktura została wykonana przez AI
