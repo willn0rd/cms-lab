@@ -17,9 +17,9 @@
 
 ### Cele strony
 
-1. Zwiększyć liczbę rezerwacji serwisowych składanych online.
-2. Skrócić drogę klienta do zakupu akcesoriów i części.
-3. Zbudować zaufanie przez jawny cennik i opinie klientów.
+1. Zwiększyć liczbę rezerwacji serwisowych składanych online
+2. Umożliwić zakup akcesoriów i części
+3. Zbudować zaufanie przez jawny cennik i gwarancje wykonania zadania
 
 ---
 
@@ -36,7 +36,7 @@
 | **Obawy** | Nieprzewidziany koszt, długi czas oczekiwania, brak roweru na dojazdy |
 | **CTA** | **„Umów serwis”** |
 
-**Jak strona mu pomaga:** cennik usług widoczny na stronie „Serwis rowerów”, przycisk „Umów serwis” przyklejony na górze ekranu mobilnego, formularz rezerwacji z wyborem terminu, informacja o czasie realizacji.
+**Jak strona mu pomaga:** cennik usług widoczny na stronie „Serwis rowerów”, dostępny przycisk „Umów serwis”, formularz rezerwacji, informacja o czasie realizacji.
 
 ### Persona 2 – Anna, 28 lat (rekreacyjnie, kupuje akcesoria)
 
@@ -49,7 +49,7 @@
 | **Obawy** | Zły dobór modelu, niezgodność z rowerem, koszty dostawy |
 | **CTA** | **„Zobacz ofertę”** |
 
-**Jak strona jej pomaga:** kategoria „Akcesoria”, filtry (typ, cena, zasilanie), porównywarka, poradnik na blogu „Jak wybrać oświetlenie rowerowe”.
+**Jak strona jej pomaga:** kategoria „Akcesoria”, poradnik na blogu „Jak wybrać oświetlenie rowerowe”.
 
 ---
 
@@ -80,7 +80,7 @@ Strona główna
 | Akcesoria | Katalog z filtrami i porównaniem | Zobacz ofertę | Anna |
 | Części | Katalog części z doborem do typu roweru | Dodaj do koszyka | Anna |
 | Blog | Poradniki, SEO, pozyskiwanie ruchu | Zobacz powiązane produkty | Anna |
-| Kontakt | Adres, mapa, godziny, telefon, formularz | Zadzwoń / Napisz | Jan |
+| Kontakt | Adres, godziny, telefon, formularz | Zadzwoń / Napisz | Jan |
 | Polityka prywatności | Zgodność z RODO i regulacjami o cookies | – | Wszyscy |
 
 ---
@@ -114,10 +114,9 @@ Strona główna → „Zobacz ofertę” → Sklep / Akcesoria → filtr „ośw
 | Dobór do FastBike | **Najlepszy** | Dobry dla samego sklepu | Zbyt rozbudowany |
 
 ## 6. Użycie AI
-- **Tekst** - Persony, Mapa strony, część tekstu wstawionego w stronach, generalne redagowanie tekstu
+- **Tekst** - generalne produkowanie tekstu w READMIE i na stronach (konieczność dostosowania)
 - **Technologiczne** - Poprawa pliku .yml, rozwiązanie problemu z bazą danych - każda strona oprócz głównej była przekierowana na localhost (zakładanie nowego codespace nie pomagało) 
-- **Planowanie** - Używane do odbijania pomysłów
-- **Szablon** - szablon do stron sprzedażowych, wymagał edycji, ale generalna struktura została wykonana przez AI
+- **Szablony** - szablon do stron sprzedażowych, wymagał dopasowania, ale generalna struktura została wykonana przez AI
 
 ## 7. Hierarcha szablonów
 - **Wpis blogowy** -> single.html
