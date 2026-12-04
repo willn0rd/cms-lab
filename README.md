@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Nazwa** | FastBike |
-| **Branża** | Serwis i sprzedaż rowerów |
+| **Branża** | Serwis i sprzedaż rzeczy do rowerów |
 | **Grupa docelowa** | Osoby jeżdżące rekreacyjnie |
 | **Propozycja wartości** | Szybka, przejrzysta i przewidywalna cenowo opieka nad rowerem |
 
@@ -30,26 +30,26 @@
 | | |
 |---|---|
 | **Urządzenie** | Smartfon |
-| **Cel** | Szybko umówić serwis roweru |
+| **Cel** | Umówić serwis roweru |
 | **Problem** | Nie wie, ile kosztuje naprawa |
-| **Potrzeby** | Orientacyjny cennik, wolne terminy, prosty formularz do wypełnienia w kilka minut |
+| **Potrzeby** | Orientacyjny cennik, prosty formularz do wypełnienia w kilka minut |
 | **Obawy** | Nieprzewidziany koszt, długi czas oczekiwania, brak roweru na dojazdy |
 | **CTA** | **„Umów serwis”** |
 
-**Jak strona mu pomaga:** cennik usług widoczny na stronie „Serwis rowerów”, dostępny przycisk „Umów serwis”, formularz rezerwacji, informacja o czasie realizacji.
+**Jak strona mu pomaga:** cennik usług widoczny na stronie „Usługi”, dostępny przycisk „Umów serwis”, formularz rezerwacji.
 
 ### Persona 2 – Anna, 28 lat (rekreacyjnie, kupuje akcesoria)
 
 | | |
 |---|---|
 | **Urządzenie** | Laptop |
-| **Cel** | Kupić nowe oświetlenie rowerowe |
+| **Cel** | Kupić nowy kask |
 | **Problem** | Nie zna dostępnych modeli |
-| **Potrzeby** | Filtrowanie i porównywanie produktów, opisy, zdjęcia, opinie, jasna cena i dostępność |
-| **Obawy** | Zły dobór modelu, niezgodność z rowerem, koszty dostawy |
-| **CTA** | **„Zobacz ofertę”** |
+| **Potrzeby** | Opisy, zdjęcia, opinie, jasna cena |
+| **Obawy** | Zły dobór modelu do potrzeb, niewygodny model, koszty dostawy |
+| **CTA** | **„Sklep”** |
 
-**Jak strona jej pomaga:** kategoria „Akcesoria”, poradnik na blogu „Jak wybrać oświetlenie rowerowe”.
+**Jak strona jej pomaga:** kategoria „Akcesoria”, poradnik na blogu "Jak dobrać kask rowerowy?".
 
 ---
 
@@ -73,13 +73,13 @@ Strona główna
 
 | Podstrona | Cel | Główne CTA | Persona |
 |---|---|---|---|
-| Strona główna | Pokazać ofertę i kierować do kluczowych działań | Umów serwis / Zobacz ofertę | Jan, Anna |
+| Strona główna | Pokazać ofertę i kierować do kluczowych działań | Umów serwis / Zobacz ofertę | Wszyscy |
 | O nas | Zbudować zaufanie (zespół, doświadczenie, lokalizacja) | Skontaktuj się | Jan |
 | Serwis rowerów | Cennik, zakres napraw, rezerwacja terminu | Umów serwis | Jan |
 | Przeglądy sezonowe | Pakiety przeglądów i ich ceny | Umów przegląd | Jan |
-| Akcesoria | Katalog z filtrami i porównaniem | Zobacz ofertę | Anna |
-| Części | Katalog części z doborem do typu roweru | Dodaj do koszyka | Anna |
-| Blog | Poradniki, SEO, pozyskiwanie ruchu | Zobacz powiązane produkty | Anna |
+| Akcesoria | Katalog produktów | Kup teraz | Anna |
+| Części | Katalog części | Kup teraz | Anna |
+| Blog | Poradniki, SEO, pozyskiwanie ruchu | Blog | Anna |
 | Kontakt | Adres, godziny, telefon, formularz | Zadzwoń / Napisz | Jan |
 | Polityka prywatności | Zgodność z RODO i regulacjami o cookies | – | Wszyscy |
 
@@ -88,10 +88,10 @@ Strona główna
 ## 4. Ścieżki użytkownika
 
 **Jan (smartfon):**
-Strona główna → „Umów serwis” → wybór rodzaju usługi i sprawdzenie ceny → wybór terminu → potwierdzenie rezerwacji.
+Strona główna → „Umów serwis” → wybór rodzaju usługi i sprawdzenie ceny → wybór terminu → rezerwacja
 
 **Anna (laptop):**
-Strona główna → „Zobacz ofertę” → Sklep / Akcesoria → filtr „oświetlenie” → porównanie modeli → koszyk → płatność.
+Strona główna → Sklep / Akcesoria → przejrzenie dostępnych modeli → zakup
 
 ---
 
