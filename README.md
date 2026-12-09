@@ -6,20 +6,20 @@
 |---|---|
 | **Nazwa** | FastBike |
 | **Branża** | Serwis i sprzedaż rzeczy do rowerów |
-| **Grupa docelowa** | Osoby jeżdżące rekreacyjnie |
+| **Grupa docelowa** | Osoby jeżdżące rowerem |
 | **Propozycja wartości** | Szybka, przejrzysta i przewidywalna cenowo opieka nad rowerem |
 
 ### Oferta
 
 - **Naprawa rowerów** – diagnostyka i usuwanie usterek
-- **Sprzedaż części i akcesoriów** – m.in. oświetlenie, zabezpieczenia, bagażniki
+- **Sprzedaż części i akcesoriów** – m.in. kaski, hamulce
 - **Przeglądy sezonowe** – przygotowanie roweru na wiosnę i zimę
 
 ### Cele strony
 
-1. Zwiększyć liczbę rezerwacji serwisowych składanych online
+1. Umożliwić rezerwacje online
 2. Umożliwić zakup akcesoriów i części
-3. Zbudować zaufanie przez jawny cennik i gwarancje wykonania zadania
+3. Zbudować zaufanie przez jawny cennik
 
 ---
 
@@ -60,7 +60,7 @@ Strona główna
 ├── O nas
 ├── Usługi
 │   ├── Serwis rowerów
-│   └── Przeglądy sezonowe
+│   └── Przegląd sezonowy
 ├── Sklep
 │   ├── Akcesoria
 │   └── Części
@@ -114,9 +114,9 @@ Strona główna → Sklep / Akcesoria → przejrzenie dostępnych modeli → zak
 | Dobór do FastBike | **Najlepszy** | Dobry dla samego sklepu | Zbyt rozbudowany |
 
 ## 6. Użycie AI
-- **Tekst** - generalne produkowanie tekstu w READMIE i na stronach (konieczność dostosowania)
-- **Technologiczne** - Poprawa pliku .yml, rozwiązanie problemu z bazą danych - każda strona oprócz głównej była przekierowana na localhost (zakładanie nowego codespace nie pomagało) 
-- **Szablony** - szablon do stron sprzedażowych, wymagał dopasowania, ale generalna struktura została wykonana przez AI
+- **Tekst** - generalne produkowanie tekstu w README i na stronach, tekst wymagał dostosowania
+- **Technologiczne** - Poprawa pliku .yml, rozwiązanie problemu z bazą danych - każda strona oprócz głównej była przekierowana na localhost (zakładanie nowego codespace nie pomagało)
+- **Szablony** - szablon do stron sprzedażowych, wymagał dopasowania, ale struktura została wykonana przez AI
 
 ## 7. Hierarcha szablonów
 - **Wpis blogowy** -> single.html
