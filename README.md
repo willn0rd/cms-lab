@@ -120,9 +120,18 @@ Strona główna → Sklep / Akcesoria → przejrzenie dostępnych modeli → zak
 
 # MP2 – Motywy
 
-## 1. Hierarcha szablonów
-- **Wpis blogowy** -> single.html
-- **Strona** (Kontakt, O nas) -> page.html
-- **Archiwum wpisów** -> archive.html
-- **Error 404** -> 404.html
-- **Szablon awaryjny** -> index.html
+## 1. Hierarcha szablonów G2
+
+| Typ widoku w WordPress | Użyty szablon z katalogu `templates/` | Ścieżka hierarchii |
+| :--- | :--- | :--- |
+| Strona główna (lista wpisów) | `index.html` | `front-page.html` → `home.html` → `index.html` |
+| Pojedynczy wpis blogowy | `single.html` | `single-post-{slug}.html` → `single-post.html` → `single.html` → `singular.html` → `index.html` |
+| Pojedyncza strona (np. O nas) | `page.html` | `page-{slug}.html` → `page-{id}.html` → `page.html` → `singular.html` → `index.html` |
+| Widok kategorii / archiwum | `archive.html` | `category-{slug}.html` → `category.html` → `archive.html` → `index.html` |
+| Nieistniejący adres URL | `404.html` | `404.html` → `index.html` |
+
+## 2. WCAG B1
+
+- **Tekst główny** (#f2f2f2) na tle (#121212): kontrast wynosi 16,74:1
+- **Kolor marki / linki** (#7cc4e0) na tle (#121212): kontrast wynosi 9,72:1
+- **Tekst przycisku** (#121212) na tle przycisku (#7cc4e0): kontrast wynosi 9,72:1
