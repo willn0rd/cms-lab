@@ -169,5 +169,19 @@ wp-content/themes/
 - **Kontrast**: Styl mf-karta (#1a1a1a na #ffffff) osiąga 17,4:1, a przycisk (#ffffff na #28303d) 13,2:1 (wymagane min. 4,5:1).
 - **Bezpieczeństwo**: Wszystkie dane wyjściowe escapowane (esc_html, esc_url, get_block_wrapper_attributes()).
 
-## 4. Użycie AI
+## 4. Hierarchia
+```text
+WordPress dobiera szablon od najbardziej szczegółowego do ogólnego (`index.html` / `index.php` jako ostateczny fallback):
+
+* **Motyw blokowy `fastbike` (L4):**
+  * Strona główna / wpisy: `index.html`
+  * Pojedynczy wpis: `single.html` → `index.html`
+  * Pojedyncza strona: `page.html` → `index.html`
+  * Archiwum / kategorie: `archive.html` → `index.html`
+  * Błąd 404: `404.html` → `index.html`
+* **Motyw potomny `mf-child` (L5):**
+  * Podstrona `/o-nas/`: `mf-child/page-o-nas.php` (nadpisuje ogólny `page.php` i `index.php` z motywu rodzica `twentytwentyone` dzięki dopasowaniu po slugu strony).
+```
+
+## 5. Użycie AI
 Asystent Gemini pomógł w diagnostyce środowiska Docker/Codespaces, korekcie składni PHP/JSON/JS oraz weryfikacji kontrastu WCAG; całość przetestowano samodzielnie w WordPressie.
