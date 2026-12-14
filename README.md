@@ -116,9 +116,11 @@ Strona główna → Sklep / Akcesoria → przejrzenie dostępnych modeli → zak
 ## 6. Użycie AI
 - **Tekst** - generalne produkowanie tekstu w README i na stronach, tekst wymagał dostosowania
 - **Technologiczne** - Poprawa pliku .yml, rozwiązanie problemu z bazą danych - każda strona oprócz głównej była przekierowana na localhost (zakładanie nowego codespace nie pomagało)
-- **Szablony** - szablon do stron sprzedażowych, wymagał dopasowania, ale struktura została wykonana przez AI
+- **Szablony** - szablon do stron sprzedażowych, wymagał dopasowania, ale struktura została wykonana przez AIfi
 
-## 7. Hierarcha szablonów
+# MP2 – Motywy
+
+## 1. Hierarcha szablonów
 - **Wpis blogowy** -> single.html
 - **Strona** (Kontakt, O nas) -> page.html
 - **Archiwum wpisów** -> archive.html
