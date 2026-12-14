@@ -120,9 +120,54 @@ Strona główna → Sklep / Akcesoria → przejrzenie dostępnych modeli → zak
 
 # MP2 – Motywy
 
-## 7. Hierarcha szablonów
-- **Wpis blogowy** -> single.html
-- **Strona** (Kontakt, O nas) -> page.html
-- **Archiwum wpisów** -> archive.html
-- **Error 404** -> 404.html
-- **Szablon awaryjny** -> index.html
+## 1. Struktura projektu
+
+```text
+wp-content/themes/
+├── fastbike/                         
+│   ├── parts/
+│   │   ├── footer.html               
+│   │   └── header.html               
+│   ├── patterns/
+│   │   └── hero-fastbike.php
+│   ├── styles/
+│   │   └── theme.json   
+│   ├── templates/
+│   │   ├── 404.html 
+│   │   ├── archive.html  
+│   │   ├── index.html  
+│   │   ├── page.html  
+│   │   └── single.html               
+│   ├── style.css                     
+│   └── theme.json                    
+│
+└── mf-child/                         
+    ├── blocks/
+    │   └── info-firmy/
+    │       ├── block.json
+    │       ├── index.asset.php
+    │       ├── index.js
+    │       └── render.php            
+    ├── functions.php              
+    ├── page-o-nas.php                
+    └── style.css   
+```
+
+## 2. Zakres wdrożenia
+
+### Motyw blokowy fastbike (L4):
+- Konfiguracja theme.json (v3), wariant kolorystyczny styles/ciemny.json, wzorzec hero-fastbike.php, części header/footer oraz komplet szablonów (index, single, page, archive, 404).
+- Zmiany wyeksportowane przez Create Block Theme, przetestowane w WordPress Playground i otagowane (v0.1.0).
+
+### Motyw potomny mf-child (L5):
+- Szablon: page-o-nas.php dla podstrony /o-nas/ (klasa mf-o-nas, dane kontaktowe).
+- Hooki (functions.php): wp_enqueue_scripts (style), after_setup_theme (i18n), excerpt_length (25 słów), the_content (notka pod wpisem).
+- Style bloków (register_block_style): mf-cien (core/button) oraz mf-karta (core/group).
+- Blok dynamiczny mf-child/info-firmy: block.json v3 + ServerSideRender (bez npm). Renderowany po stronie serwera (render.php), dzięki czemu zmiana nazwy witryny w ustawieniach WP aktualizuje blok automatycznie na wszystkich podstronach bez ręcznej edycji treści. 
+
+## 3. Dostępność (WCAG 2.2 AA) i bezpieczeństwo
+- **Kontrast**: Styl mf-karta (#1a1a1a na #ffffff) osiąga 17,4:1, a przycisk (#ffffff na #28303d) 13,2:1 (wymagane min. 4,5:1).
+- **Bezpieczeństwo**: Wszystkie dane wyjściowe escapowane (esc_html, esc_url, get_block_wrapper_attributes()).
+
+## 4. Użycie AI
+Asystent Gemini pomógł w diagnostyce środowiska Docker/Codespaces, korekcie składni PHP/JSON/JS oraz weryfikacji kontrastu WCAG; całość przetestowano samodzielnie w WordPressie.
