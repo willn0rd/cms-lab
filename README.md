@@ -120,7 +120,7 @@ Strona główna → Sklep / Akcesoria → przejrzenie dostępnych modeli → zak
 
 # MP2 – Motywy
 
-## 1. Hierarcha szablonów
+## 7. Hierarcha szablonów
 - **Wpis blogowy** -> single.html
 - **Strona** (Kontakt, O nas) -> page.html
 - **Archiwum wpisów** -> archive.html

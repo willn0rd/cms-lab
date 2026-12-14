@@ -821,3 +821,9 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 /*M!100616 SET NOTE_VERBOSITY=@OLD_NOTE_VERBOSITY */;
 
 -- Dump completed on 2026-11-27 12:52:00
+
+cat << 'EOF' >> .gitignore
+*.zip
+node_modules/
+.DS_Store
+EOF

@@ -2,21 +2,28 @@
 
 <!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
 <main class="wp-block-group">
+	<!-- wp:query-title {"type":"archive"} /-->
+	<!-- wp:term-description /-->
 
-<!-- wp:query {"query":{"inherit":true}} -->
-<div class="wp-block-query">
+	<!-- wp:query {"queryId":1,"query":{"perPage":10,"postType":"post","inherit":true}} -->
+	<div class="wp-block-query">
+		<!-- wp:post-template -->
+			<!-- wp:post-title {"isLink":true,"level":2} /-->
+			<!-- wp:post-excerpt /-->
+		<!-- /wp:post-template -->
 
-<!-- wp:post-template -->
+		<!-- wp:query-pagination -->
+			<!-- wp:query-pagination-previous /-->
+			<!-- wp:query-pagination-next /-->
+		<!-- /wp:query-pagination -->
 
-<!-- wp:post-title {"isLink":true} /-->
-
-<!-- wp:post-excerpt /-->
-
-<!-- /wp:post-template -->
-
-</div>
-<!-- /wp:query -->
-
+		<!-- wp:query-no-results -->
+			<!-- wp:paragraph -->
+			<p>Brak wpisów w tym archiwum.</p>
+			<!-- /wp:paragraph -->
+		<!-- /wp:query-no-results -->
+	</div>
+	<!-- /wp:query -->
 </main>
 <!-- /wp:group -->
 
