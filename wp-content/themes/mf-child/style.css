@@ -1,0 +1,23 @@
+/*
+Theme Name: MF Child
+Template: twentytwentyone
+Description: Motyw potomny do MP2
+Author: Mateusz Warszawski
+Version: 1.0.0
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+Text Domain: mf-child
+*/
+
+:root {
+	--mf-accent: #1e3a5f;
+}
+
+a {
+	color: var(--mf-accent);
+}
+
+h1, h2, h3, .entry-title {
+	font-family: system-ui, -apple-system, sans-serif;
+	color: var(--mf-accent);
+}
